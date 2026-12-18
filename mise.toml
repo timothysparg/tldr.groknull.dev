@@ -1,4 +1,4 @@
-min_version = "2026.9.14"  # .mise/conf.d/ folder fragments
+min_version = "2026.12.0"  # .mise/conf.d/ fragments and [monorepo] lockfile = true
 monorepo_root = true
 
 [settings]
@@ -7,6 +7,7 @@ experimental = true
 
 [monorepo]
 config_roots = ["modules/ROOT/pages/posts/*"]
+lockfile = true
 
 [env]
 ASSETS_DIR = "{{config_root}}/modules/ROOT/assets"
